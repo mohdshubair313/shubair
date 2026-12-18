@@ -13,12 +13,12 @@ export const QUICK_QUESTIONS = [
 const normalize = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const contact = `[Email Shubair](mailto:${portfolio.email}) · [LinkedIn](${portfolio.socials[1].url}) · [Book a call](${portfolio.booking})`;
 const projectAnswer = (project: (typeof portfolio.projects)[number]) => {
-    const published = project.link !== "#" ? `[Live demo](${project.link})` : "In development";
+    const published = project.link !== "#" ? `[Live demo](${project.link})` : project.underDev ? "In development" : "Explore the code";
     const github = project.github !== "#" ? ` · [Source code](${project.github})` : "";
     return `**${project.title}**\n\n${project.description}\n\n**Published tech stack:** ${project.tags.join(", ")}\n\n${published}${github}`;
 };
 const experienceAnswer = portfolio.experiences.map((item) => `**${item.title} · ${item.company}**\n${item.date} · ${item.location}\n\n${item.description}\n\nTools: ${item.skills.join(", ")}`).join("\n\n---\n\n");
-const projectsAnswer = "Here are Shubair's projects:\n\n" + portfolio.projects.map((project) => `- **${project.title}** — ${project.description} ${project.link !== "#" ? `[Demo](${project.link})` : "(In development)"}`).join("\n") + `\n\n[Explore all projects](${portfolio.website}/projects)`;
+const projectsAnswer = "Here are Shubair's projects:\n\n" + portfolio.projects.map((project) => `- **${project.title}** — ${project.description} ${project.link !== "#" ? `[Demo](${project.link})` : project.underDev ? "(In development)" : `[Source code](${project.github})`}`).join("\n") + `\n\n[Explore all projects](${portfolio.website}/projects)`;
 const blogsAnswer = "Shubair's published articles:\n\n" + blogs.map((blog) => `- [${blog.title}](${blog.url}) — ${blog.summary} (${blog.readingTime})`).join("\n");
 
 export const portfolioDocuments: KnowledgeDocument[] = [

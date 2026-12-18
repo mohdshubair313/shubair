@@ -3,7 +3,7 @@
   "role": "Software Engineer & AI Engineer Intern (learning ML/DL)",
   "summary": "Building AI-powered systems and full-stack applications.",
   "availability": "Open to full-time roles, internships, and collaborations. Interested in Japan, Germany, and opportunities worldwide.",
-  "website": "https://www.shubair.in",
+  "website": "https://shubair.in",
   "email": "hey@shubair.in",
   "booking": "https://cal.com/mohdshubair313/30min",
   "socials": [
@@ -56,7 +56,7 @@
       "title": "TradeInsight",
       "description": "A FastAPI service that analyzes market data and provides trade opportunity insights for specific sectors in India.",
       "image": "/pro6.png",
-      "link": "https://trade-opportunity-by-ai.vercel.app/",
+      "link": "#",
       "github": "https://github.com/mohdshubair313/Trade_opportunity_ByAI",
       "tags": [
         "FastAPI",
@@ -70,8 +70,8 @@
       "title": "Friends AI",
       "description": "AI virtual friend that understands emotions and provides meaningful conversations powered by advanced language models.",
       "image": "/pro1.png",
-      "link": "https://friends-ai-sunf.vercel.app",
-      "github": "#",
+      "link": "#",
+      "github": "https://github.com/mohdshubair313/FriendsAI",
       "tags": [
         "Next.js",
         "TypeScript",
@@ -87,8 +87,8 @@
       "title": "Chaty AI",
       "description": "Intelligent research assistant that understands documents, answers questions contextually, and extracts insights using vector embeddings and LLMs.",
       "image": "/pro5.png",
-      "link": "https://chaty-ai.vercel.app",
-      "github": "https://github.com/mohdshubair313/ChatyBackend",
+      "link": "#",
+      "github": "https://github.com/mohdshubair313/ChatyAI",
       "tags": [
         "Next.js",
         "LangChain",
@@ -101,8 +101,8 @@
       "title": "Bollyscript AI",
       "description": "AI-powered Bollywood script generation platform that creates movie scripts with custom scenes, dialogues, and characters.",
       "image": "/bollyProjectImages/bollyPro1.png",
-      "link": "https://bollyscript.vercel.app",
-      "github": "#",
+      "link": "#",
+      "github": "https://github.com/mohdshubair313/Bollywood_Script_deepshorts",
       "tags": [
         "Next.js",
         "OpenAI",
@@ -115,8 +115,8 @@
       "title": "Next Stripe",
       "description": "Premium subscription management platform with Stripe payment gateway integration for seamless billing experiences.",
       "image": "/pro2.png",
-      "link": "https://next-stripe-smoky.vercel.app/",
-      "github": "#",
+      "link": "#",
+      "github": "https://github.com/mohdshubair313/NextStripe",
       "tags": [
         "Stripe",
         "Payments",
@@ -128,7 +128,7 @@
       "title": "iPhone Landing Page",
       "description": "Stunning 3D landing page for iPhone featuring smooth animations and interactive product showcase.",
       "image": "/pro3.png",
-      "link": "https://apple3-d-page-sepia.vercel.app/",
+      "link": "https://apple3dpage.shubair313.workers.dev",
       "github": "https://github.com/mohdshubair313/Apple3DPage",
       "tags": [
         "3D",

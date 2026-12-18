@@ -3,7 +3,6 @@ import "./globals.css";
 import { Inter, Instrument_Serif, Geist_Mono } from 'next/font/google'
 import { Navbar } from "@/components/Navbar";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import { Analytics } from "@vercel/analytics/react"
 import { Toaster } from "sonner";
 
 const inter = Inter({
@@ -24,7 +23,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://shubair.in'
   ),
   title: {
     template: "%s | Mohd Shubair — Software Engineer",
@@ -52,7 +51,7 @@ export const metadata: Metadata = {
     title: "Mohd Shubair — Software Engineer",
     description:
       "Full-stack engineer and AI specialist building intelligent systems and pixel-perfect interfaces.",
-    url: "https://shubair.vercel.app/",
+    url: "https://shubair.in/",
     type: "website",
     images: [
       {
@@ -90,7 +89,6 @@ export default function RootLayout({
               {children}
             </main>
           </div>
-          <Analytics />
           <Toaster position="top-center" richColors />
         </ThemeProvider>
       </body>

@@ -12,13 +12,14 @@ type Project = (typeof portfolio.projects)[number] & { underDev?: boolean };
 const projects: Project[] = portfolio.projects;
 
 const ProjectCard = ({ project }: { project: (typeof projects)[number] }) => {
+  const destination = project.link === "#" ? project.github : project.link;
   const [imgError, setImgError] = useState(false);
 
   return (
     <div className="group flex flex-col gap-3">
       {/* Project Image */}
       <a
-        href={project.underDev ? undefined : project.link}
+        href={project.underDev ? undefined : destination}
         target="_blank"
         rel="noopener noreferrer"
         className={project.underDev ? "cursor-default" : "cursor-pointer"}

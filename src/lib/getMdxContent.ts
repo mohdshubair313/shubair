@@ -1,7 +1,6 @@
 import { compileMDX } from "next-mdx-remote/rsc";
 import matter from "gray-matter";
-import fs from "fs";
-import path from "path";
+import blogSources from "@/content/generated/blog-source.json";
 import { mdxComponents } from "@/components/mdx-components";
 import rehypeSlug from "rehype-slug";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
@@ -18,9 +17,8 @@ function calculateReadingTime(content: string): string {
 }
 
 export async function getMdxContent(slug: string) {
-  const filePath = path.join(process.cwd(), "src/content/blogs", `${slug}.mdx`);
-
-  const source = fs.readFileSync(filePath, "utf-8");
+  const source = (blogSources as Record<string, string>)[slug];
+  if (!source) throw new Error(`Unknown blog: ${slug}`);
   const { content, data } = matter(source);
 
   const toc: TOCItem[] = [];
@@ -68,21 +66,13 @@ export async function getMdxContent(slug: string) {
 
 // Get all blog slugs for static generation
 export function getAllBlogSlugs(): string[] {
-  const contentDir = path.join(process.cwd(), "src/content/blogs");
-  const files = fs.readdirSync(contentDir).filter((f) => f.endsWith(".mdx"));
-  return files.map((file) => file.replace(".mdx", ""));
+  return Object.keys(blogSources);
 }
 
 // Get all blogs for listing
 export function getAllBlogs() {
-  const contentDir = path.join(process.cwd(), "src/content/blogs");
-  const files = fs.readdirSync(contentDir).filter((f) => f.endsWith(".mdx"));
-
-  const blogs = files.map((file) => {
-    const filePath = path.join(contentDir, file);
-    const source = fs.readFileSync(filePath, "utf-8");
+  const blogs = Object.entries(blogSources).map(([slug, source]) => {
     const { data } = matter(source);
-    const slug = file.replace(".mdx", "");
 
     return {
       slug,

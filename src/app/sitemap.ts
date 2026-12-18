@@ -1,7 +1,7 @@
 // app/sitemap.ts
 import type { MetadataRoute } from 'next'
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL as string // e.g. your deployed domain
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://shubair.in'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

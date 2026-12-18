@@ -2,19 +2,19 @@
   {
     "title": "Attention Is All You Need: From Intuition to Implementation",
     "summary": "A step-by-step explanation of tokens, queries, keys, values, masking, and the Transformer—with a small attention implementation you can inspect.",
-    "url": "https://www.shubair.in/blogs/AOYN_PAPER",
+    "url": "https://shubair.in/blogs/AOYN_PAPER",
     "readingTime": "10 min read"
   },
   {
     "title": "Harness Engineering: Building Reliable AI Agents",
     "summary": "How tools, state, verification, and bounded workflows turn model output into work you can trust—with interactive examples and practical templates.",
-    "url": "https://www.shubair.in/blogs/HarnessEngineering",
+    "url": "https://shubair.in/blogs/HarnessEngineering",
     "readingTime": "11 min read"
   },
   {
     "title": "LangChain in TypeScript: From Model Calls to Reliable RAG",
     "summary": "Build a clear mental model of prompts, runnables, retrieval, and stateful workflows—then connect them to a streaming Next.js interface.",
-    "url": "https://www.shubair.in/blogs/langchain-guide",
+    "url": "https://shubair.in/blogs/langchain-guide",
     "readingTime": "10 min read"
   }
 ]

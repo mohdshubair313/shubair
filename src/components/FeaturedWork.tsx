@@ -11,13 +11,14 @@ type Project = (typeof portfolio.projects)[number];
 const projects = portfolio.projects.slice(0, 4);
 
 const ProjectCard = ({ project }: { project: Project }) => {
+  const destination = project.link === "#" ? project.github : project.link;
   const [imgError, setImgError] = useState(false);
 
   return (
     <div className="group flex flex-col gap-3">
       {/* Project Image */}
       <a
-        href={project.link}
+        href={destination}
         target="_blank"
         rel="noopener noreferrer"
         className="block relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-900"
@@ -42,7 +43,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
       <div className="flex flex-col gap-1.5">
         <div className="flex items-center justify-between">
           <a
-            href={project.link}
+            href={destination}
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm font-medium text-neutral-900 dark:text-white hover:underline underline-offset-4 transition-all"
@@ -61,8 +62,9 @@ const ProjectCard = ({ project }: { project: Project }) => {
                 <Github className="w-3.5 h-3.5" />
               </a>
             )}
+            {project.link !== "#" && (
             <a
-              href={project.link}
+              href={destination}
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors"
@@ -70,6 +72,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
               <ExternalLink className="w-3.5 h-3.5" />
               <span className="sr-only">Open {project.title} demo</span>
             </a>
+            )}
           </div>
         </div>
         <p className="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed line-clamp-2">
